@@ -57,7 +57,7 @@ from portfolio_monitor.ui.styles import (
 )
 from portfolio_monitor.ui.tabs import render_tab_bar
 
-VERSION = "2.5"
+VERSION = "2.6"
 
 
 def _load_update(msg: str, pct: float = 0) -> None:
